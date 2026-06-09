@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EsportsArena | Platform Manajemen Turnamen Esports</title>
+    <meta name="description" content="Platform manajemen turnamen esports terlengkap. Daftarkan timmu, ikuti turnamen bergengsi, dan jadilah juara!">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 1. Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Esports<span class="text-neon">Arena</span></h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#tournaments">Tournaments</a></li>
+                    <li><a href="#matches">Matches</a></li>
+                    <li><a href="#teams">Teams</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <button class="btn btn-outline" onclick="openModal('registerTeamModal')">Daftar Tim</button>
+                <button class="btn btn-primary">Masuk</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 class="headline">Buktikan Nyalimu di <span class="text-neon">Arena!</span></h2>
+            <p class="sub-headline">Platform manajemen turnamen esports terlengkap. Daftarkan timmu, ikuti turnamen bergengsi, dan jadilah juara di berbagai kompetisi bergengsi!</p>
+            <button class="btn btn-primary btn-large cta-glow" onclick="openModal('registerTeamModal')">Daftarkan Timmu Sekarang</button>
+        </div>
+    </section>
+
+    <!-- 3. Section: Tournaments -->
+    <section id="tournaments" class="section">
+        <div class="container">
+            <h2 class="section-title">Turnamen <span class="text-neon">Berjalan & Mendatang</span></h2>
+            <div class="card-grid">
+                <!-- Card 1 -->
+                <div class="card tournament-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Esports Gaming Setup">
+                        <span class="badge badge-open">Pendaftaran Buka</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="game-name">Mobile Legends: Bang Bang</div>
+                        <h3 class="tournament-title">MLBB Community Cup 2026</h3>
+                        <div class="tournament-info">
+                            <div class="info-item">
+                                <span class="info-label">Total Hadiah</span>
+                                <span class="info-value text-neon">Rp 10.000.000</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Biaya Slot</span>
+                                <span class="info-value">Rp 50.000</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Sisa Kuota</span>
+                                <span class="info-value">12 / 32 Tim</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline btn-full glow-hover" onclick="openModal('joinTournamentModal')">Detail & Join</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card tournament-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1538481199005-c710c4e965fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mobile Gaming">
+                        <span class="badge badge-ongoing">Berjalan</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="game-name">PUBG Mobile</div>
+                        <h3 class="tournament-title">PUBGM Weekly Scrim</h3>
+                        <div class="tournament-info">
+                            <div class="info-item">
+                                <span class="info-label">Total Hadiah</span>
+                                <span class="info-value text-neon">Rp 5.000.000</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Biaya Slot</span>
+                                <span class="info-value">Gratis</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Sisa Kuota</span>
+                                <span class="info-value">Penuh</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline btn-full btn-disabled" disabled>Detail & Join</button>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="card tournament-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="PC Gaming">
+                        <span class="badge badge-open">Pendaftaran Buka</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="game-name">Valorant</div>
+                        <h3 class="tournament-title">Valorant Radiant Series</h3>
+                        <div class="tournament-info">
+                            <div class="info-item">
+                                <span class="info-label">Total Hadiah</span>
+                                <span class="info-value text-neon">Rp 15.000.000</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Biaya Slot</span>
+                                <span class="info-value">Rp 100.000</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Sisa Kuota</span>
+                                <span class="info-value">4 / 16 Tim</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-outline btn-full glow-hover" onclick="openModal('joinTournamentModal')">Detail & Join</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Section: Matches -->
+    <section id="matches" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Jadwal & Hasil <span class="text-neon">Pertandingan</span></h2>
+            <div class="match-list">
+                <!-- Match 1 -->
+                <div class="match-card">
+                    <div class="match-team team-left">
+                        <div class="team-logo" style="background-color: #f39c12;">EVO</div>
+                        <span class="team-name" onclick="openModal('teamProfileModal')">EVOS Legends</span>
+                    </div>
+                    <div class="match-center">
+                        <div class="match-round badge-round">Grand Final</div>
+                        <div class="match-score text-neon">3 - 1</div>
+                        <div class="match-status status-done">Selesai</div>
+                    </div>
+                    <div class="match-team team-right">
+                        <span class="team-name" onclick="openModal('teamProfileModal')">RRQ Hoshi</span>
+                        <div class="team-logo" style="background-color: #e74c3c;">RRQ</div>
+                    </div>
+                </div>
+
+                <!-- Match 2 -->
+                <div class="match-card">
+                    <div class="match-team team-left">
+                        <div class="team-logo" style="background-color: #9b59b6;">ONC</div>
+                        <span class="team-name" onclick="openModal('teamProfileModal')">ONIC Esports</span>
+                    </div>
+                    <div class="match-center">
+                        <div class="match-round badge-round">Semifinal</div>
+                        <div class="match-time">19:00 WIB</div>
+                        <div class="match-status status-upcoming">Mendatang</div>
+                    </div>
+                    <div class="match-team team-right">
+                        <span class="team-name" onclick="openModal('teamProfileModal')">BTR</span>
+                        <div class="team-logo" style="background-color: #e67e22;">BTR</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Section: Top Teams Leaderboard -->
+    <section id="teams" class="section">
+        <div class="container">
+            <h2 class="section-title">Top Teams <span class="text-neon">Leaderboard</span></h2>
+            <div class="table-responsive">
+                <table class="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Nama Tim</th>
+                            <th>Region</th>
+                            <th>Peringkat Akhir (Terbaru)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="rank rank-1">#1</td>
+                            <td class="team-name-cell" onclick="openModal('teamProfileModal')">
+                                <div class="team-logo-small" style="background-color: #f39c12;"></div>
+                                EVOS Legends
+                            </td>
+                            <td>Jakarta, ID</td>
+                            <td><span class="badge badge-1st">Juara 1</span></td>
+                        </tr>
+                        <tr>
+                            <td class="rank rank-2">#2</td>
+                            <td class="team-name-cell" onclick="openModal('teamProfileModal')">
+                                <div class="team-logo-small" style="background-color: #e74c3c;"></div>
+                                RRQ Hoshi
+                            </td>
+                            <td>Jakarta, ID</td>
+                            <td><span class="badge badge-2nd">Runner-up</span></td>
+                        </tr>
+                        <tr>
+                            <td class="rank rank-3">#3</td>
+                            <td class="team-name-cell" onclick="openModal('teamProfileModal')">
+                                <div class="team-logo-small" style="background-color: #9b59b6;"></div>
+                                ONIC Esports
+                            </td>
+                            <td>Bandung, ID</td>
+                            <td><span class="badge badge-3rd">Juara 3</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">
+                <h2>Esports<span class="text-neon">Arena</span></h2>
+            </div>
+            <p>&copy; 2026 EsportsArena. Platform Manajemen Kompetisi E-Sports. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Modal Profil Tim -->
+    <div class="modal" id="teamProfileModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('teamProfileModal')">&times;</span>
+            <div class="team-profile-header">
+                <div class="team-logo-large" style="background-color: #f39c12;">EVO</div>
+                <h2>EVOS Legends</h2>
+                <p>Region: Jakarta, ID</p>
+            </div>
+            <div class="team-roster">
+                <h3>Roster Pemain</h3>
+                <ul class="player-list">
+                    <li>
+                        <div class="player-info">
+                            <strong>JessNoLimit (Kapten)</strong>
+                            <span>Role: Jungler</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="player-info">
+                            <strong>Oura</strong>
+                            <span>Role: EXP Lane</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="player-info">
+                            <strong>Luminaire</strong>
+                            <span>Role: Mid Lane</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Daftar Tim -->
+    <div class="modal" id="registerTeamModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('registerTeamModal')">&times;</span>
+            <h2>Daftar Tim (Langkah 1)</h2>
+            <form class="custom-form" onsubmit="event.preventDefault(); closeModal('registerTeamModal'); openModal('registerPlayerModal');">
+                <div class="form-group">
+                    <label>Nama Tim</label>
+                    <input type="text" placeholder="Masukkan nama tim" required>
+                </div>
+                <div class="form-group">
+                    <label>Region</label>
+                    <input type="text" placeholder="Contoh: Jakarta" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Kontak</label>
+                    <input type="email" placeholder="email@domain.com" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full cta-glow">Lanjut Isi Data Pemain</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Daftar Pemain (Langkah 2) -->
+    <div class="modal" id="registerPlayerModal">
+        <div class="modal-content" style="max-height: 90vh; overflow-y: auto;">
+            <span class="close" onclick="closeModal('registerPlayerModal')">&times;</span>
+            <h2>Data Pemain (Langkah 2)</h2>
+            <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 0.9rem;">Masukkan data kapten dan anggota tim (tabel PLAYERS).</p>
+            <form class="custom-form" onsubmit="event.preventDefault(); closeModal('registerPlayerModal'); alert('Berhasil! Data Tim dan Pemain telah didaftarkan.');">
+                
+                <h3 style="color: var(--accent-alt); margin-bottom: 10px; font-size: 1rem;">Kapten Tim</h3>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <input type="text" placeholder="Nickname Kapten" required>
+                </div>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <select required>
+                        <option value="" disabled selected>Pilih Role...</option>
+                        <option>Jungler</option>
+                        <option>Roamer / Support</option>
+                        <option>Midlaner</option>
+                        <option>Gold Laner</option>
+                        <option>EXP Laner</option>
+                    </select>
+                </div>
+                
+                <h3 style="color: var(--accent-alt); margin-bottom: 10px; margin-top: 25px; font-size: 1rem;">Anggota 1</h3>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <input type="text" placeholder="Nickname Anggota" required>
+                </div>
+                <div class="form-group" style="margin-bottom: 15px;">
+                    <select required>
+                        <option value="" disabled selected>Pilih Role...</option>
+                        <option>Jungler</option>
+                        <option>Roamer / Support</option>
+                        <option>Midlaner</option>
+                        <option>Gold Laner</option>
+                        <option>EXP Laner</option>
+                    </select>
+                </div>
+
+                <button type="button" class="btn btn-outline btn-full" style="margin-bottom: 20px;">+ Tambah Anggota Lainnya</button>
+
+                <button type="submit" class="btn btn-primary btn-full cta-glow">Selesai & Daftarkan Tim</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Ikut Turnamen -->
+    <div class="modal" id="joinTournamentModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('joinTournamentModal')">&times;</span>
+            <h2>Ikuti Turnamen</h2>
+            <div class="tournament-summary">
+                <h3>MLBB Community Cup 2026</h3>
+                <p>Biaya Pendaftaran: <strong class="text-neon">Rp 50.000</strong></p>
+                <p style="font-size: 0.85rem; color: #aaa; margin-top: 5px;">Sisa Kuota: 12 Tim</p>
+            </div>
+            <form class="custom-form" onsubmit="event.preventDefault(); alert('Lanjut ke halaman pembayaran & verifikasi (status_pembayaran = pending).');">
+                <div class="form-group">
+                    <label>Pilih Tim Anda</label>
+                    <select required>
+                        <option value="" disabled selected>Pilih Tim Terdaftar...</option>
+                        <option>EVOS Legends</option>
+                        <option>Tim Baru Saya</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full cta-glow">Lanjut ke Pembayaran</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
